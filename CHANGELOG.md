@@ -1,5 +1,11 @@
 ## Release Notes
 
+## [1.0.8-srcdslab]
+
+### Changed
+
+- CI: releases go through the shared `srcdslab/ci-workflows` release workflow (the old tag job could leave the `latest` release missing or broken), and the plugin is also built with the newest SourceMod snapshot.
+
 ## [1.0.7-srcdslab]
 
 First srcdslab release, ported from Show Damage 1.0.7 by exvel
