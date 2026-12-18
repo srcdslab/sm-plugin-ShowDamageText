@@ -5,7 +5,7 @@
 #include <clientprefs>
 #include <multicolors>
 
-#define PLUGIN_VERSION "1.0.7-srcdslab"
+#define PLUGIN_VERSION "1.0.8-srcdslab"
 
 public Plugin myinfo =
 {
